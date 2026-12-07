@@ -1,4 +1,4 @@
-# BEM 104 — Rebalancing frequency and low-volatility portfolios
+# BEM 104 - Rebalancing frequency and low-volatility portfolios
 
 ## Research question
 Does increasing the rebalancing frequency of an equally weighted low-volatility U.S. equity portfolio reduce realized annualized volatility? Secondary outcomes: Sharpe ratio using daily Treasury bill returns and realized portfolio turnover. **Transaction costs are excluded.**
