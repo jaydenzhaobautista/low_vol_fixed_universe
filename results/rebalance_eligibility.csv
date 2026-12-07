@@ -1,0 +1,134 @@
+date,status,scheduled_frequencies,complete_history,eligible_stocks
+2014-12-31,Formation,"Monthly, Quarterly, Semiannual, Annual",435,435
+2015-01-30,Rebalanced,Monthly,435,435
+2015-02-27,Rebalanced,Monthly,435,435
+2015-03-31,Rebalanced,"Monthly, Quarterly",435,435
+2015-04-30,Rebalanced,Monthly,436,436
+2015-05-29,Rebalanced,Monthly,438,438
+2015-06-30,Rebalanced,"Monthly, Quarterly, Semiannual",438,438
+2015-07-31,Rebalanced,Monthly,440,440
+2015-08-31,Rebalanced,Monthly,440,440
+2015-09-30,Rebalanced,"Monthly, Quarterly",440,440
+2015-10-30,Rebalanced,Monthly,442,442
+2015-11-30,Rebalanced,Monthly,442,442
+2015-12-31,Rebalanced,"Monthly, Quarterly, Semiannual, Annual",442,442
+2016-01-29,Rebalanced,Monthly,444,444
+2016-02-29,Rebalanced,Monthly,445,445
+2016-03-31,Rebalanced,"Monthly, Quarterly",445,445
+2016-04-29,Rebalanced,Monthly,445,445
+2016-05-31,Rebalanced,Monthly,446,446
+2016-06-30,Rebalanced,"Monthly, Quarterly, Semiannual",449,449
+2016-07-29,Rebalanced,Monthly,449,449
+2016-08-31,Rebalanced,Monthly,449,449
+2016-09-30,Rebalanced,"Monthly, Quarterly",449,449
+2016-10-31,Rebalanced,Monthly,450,450
+2016-11-30,Rebalanced,Monthly,451,451
+2016-12-30,Rebalanced,"Monthly, Quarterly, Semiannual, Annual",452,452
+2017-01-31,Rebalanced,Monthly,452,452
+2017-02-28,Rebalanced,Monthly,452,452
+2017-03-31,Rebalanced,"Monthly, Quarterly",452,452
+2017-04-28,Rebalanced,Monthly,452,452
+2017-05-31,Rebalanced,Monthly,453,453
+2017-06-30,Rebalanced,"Monthly, Quarterly, Semiannual",454,454
+2017-07-31,Rebalanced,Monthly,454,454
+2017-08-31,Rebalanced,Monthly,455,455
+2017-09-29,Rebalanced,"Monthly, Quarterly",456,456
+2017-10-31,Rebalanced,Monthly,457,457
+2017-11-30,Rebalanced,Monthly,457,457
+2017-12-29,Rebalanced,"Monthly, Quarterly, Semiannual, Annual",457,457
+2018-01-31,Rebalanced,Monthly,457,457
+2018-02-28,Rebalanced,Monthly,457,457
+2018-03-29,Rebalanced,"Monthly, Quarterly",457,457
+2018-04-30,Rebalanced,Monthly,458,458
+2018-05-31,Rebalanced,Monthly,458,458
+2018-06-29,Rebalanced,"Monthly, Quarterly, Semiannual",458,458
+2018-07-31,Rebalanced,Monthly,461,461
+2018-08-31,Rebalanced,Monthly,461,461
+2018-09-28,Rebalanced,"Monthly, Quarterly",461,461
+2018-10-31,Rebalanced,Monthly,463,463
+2018-11-30,Rebalanced,Monthly,464,464
+2018-12-31,Rebalanced,"Monthly, Quarterly, Semiannual, Annual",464,464
+2019-01-31,Rebalanced,Monthly,464,464
+2019-02-28,Rebalanced,Monthly,464,464
+2019-03-29,Rebalanced,"Monthly, Quarterly",464,464
+2019-04-30,Rebalanced,Monthly,464,464
+2019-05-31,Rebalanced,Monthly,464,464
+2019-06-28,Rebalanced,"Monthly, Quarterly, Semiannual",465,465
+2019-07-31,Rebalanced,Monthly,466,466
+2019-08-30,Rebalanced,Monthly,467,467
+2019-09-30,Rebalanced,"Monthly, Quarterly",467,467
+2019-10-31,Rebalanced,Monthly,468,468
+2019-11-29,Rebalanced,Monthly,469,469
+2019-12-31,Rebalanced,"Monthly, Quarterly, Semiannual, Annual",469,469
+2020-01-31,Rebalanced,Monthly,469,469
+2020-02-28,Rebalanced,Monthly,470,470
+2020-03-31,Rebalanced,"Monthly, Quarterly",470,470
+2020-04-30,Rebalanced,Monthly,471,471
+2020-05-29,Rebalanced,Monthly,473,473
+2020-06-30,Rebalanced,"Monthly, Quarterly, Semiannual",473,473
+2020-07-31,Rebalanced,Monthly,473,473
+2020-08-31,Rebalanced,Monthly,473,473
+2020-09-30,Rebalanced,"Monthly, Quarterly",473,473
+2020-10-30,Rebalanced,Monthly,473,473
+2020-11-30,Rebalanced,Monthly,473,473
+2020-12-31,Rebalanced,"Monthly, Quarterly, Semiannual, Annual",473,473
+2021-01-29,Rebalanced,Monthly,474,474
+2021-02-26,Rebalanced,Monthly,474,474
+2021-03-31,Rebalanced,"Monthly, Quarterly",474,474
+2021-04-30,Rebalanced,Monthly,474,474
+2021-05-28,Rebalanced,Monthly,474,474
+2021-06-30,Rebalanced,"Monthly, Quarterly, Semiannual",474,474
+2021-07-30,Rebalanced,Monthly,475,475
+2021-08-31,Rebalanced,Monthly,476,476
+2021-09-30,Rebalanced,"Monthly, Quarterly",476,476
+2021-10-29,Rebalanced,Monthly,476,476
+2021-11-30,Rebalanced,Monthly,476,476
+2021-12-31,Rebalanced,"Monthly, Quarterly, Semiannual, Annual",477,477
+2022-01-31,Rebalanced,Monthly,477,477
+2022-02-28,Rebalanced,Monthly,477,477
+2022-03-31,Rebalanced,"Monthly, Quarterly",480,480
+2022-04-29,Rebalanced,Monthly,480,480
+2022-05-31,Rebalanced,Monthly,481,481
+2022-06-30,Rebalanced,"Monthly, Quarterly, Semiannual",482,482
+2022-07-29,Rebalanced,Monthly,482,482
+2022-08-31,Rebalanced,Monthly,482,482
+2022-09-30,Rebalanced,"Monthly, Quarterly",483,483
+2022-10-31,Rebalanced,Monthly,483,483
+2022-11-30,Rebalanced,Monthly,483,483
+2022-12-30,Rebalanced,"Monthly, Quarterly, Semiannual, Annual",483,483
+2023-01-31,Rebalanced,Monthly,483,483
+2023-02-28,Rebalanced,Monthly,483,483
+2023-03-31,Rebalanced,"Monthly, Quarterly",485,485
+2023-04-28,Rebalanced,Monthly,485,485
+2023-05-31,Rebalanced,Monthly,485,485
+2023-06-30,Rebalanced,"Monthly, Quarterly, Semiannual",485,485
+2023-07-31,Rebalanced,Monthly,485,485
+2023-08-31,Rebalanced,Monthly,485,485
+2023-09-29,Rebalanced,"Monthly, Quarterly",485,485
+2023-10-31,Rebalanced,Monthly,486,486
+2023-11-30,Rebalanced,Monthly,486,486
+2023-12-29,Rebalanced,"Monthly, Quarterly, Semiannual, Annual",488,488
+2024-01-31,Rebalanced,Monthly,488,488
+2024-02-29,Rebalanced,Monthly,489,489
+2024-03-28,Rebalanced,"Monthly, Quarterly",489,489
+2024-04-30,Rebalanced,Monthly,491,491
+2024-05-31,Rebalanced,Monthly,491,491
+2024-06-28,Rebalanced,"Monthly, Quarterly, Semiannual",491,491
+2024-07-31,Rebalanced,Monthly,491,491
+2024-08-30,Rebalanced,Monthly,492,492
+2024-09-30,Rebalanced,"Monthly, Quarterly",492,492
+2024-10-31,Rebalanced,Monthly,492,492
+2024-11-29,Rebalanced,Monthly,492,492
+2024-12-31,Rebalanced,"Monthly, Quarterly, Semiannual, Annual",492,492
+2025-01-31,Rebalanced,Monthly,493,493
+2025-02-28,Rebalanced,Monthly,493,493
+2025-03-31,Rebalanced,"Monthly, Quarterly",493,493
+2025-04-30,Rebalanced,Monthly,493,493
+2025-05-30,Rebalanced,Monthly,493,493
+2025-06-30,Rebalanced,"Monthly, Quarterly, Semiannual",493,493
+2025-07-31,Rebalanced,Monthly,493,493
+2025-08-29,Rebalanced,Monthly,493,493
+2025-09-30,Rebalanced,"Monthly, Quarterly",493,493
+2025-10-31,Rebalanced,Monthly,493,493
+2025-11-28,Rebalanced,Monthly,493,493
+2025-12-31,Skipped: final close,"Monthly, Quarterly, Semiannual, Annual",494,494
