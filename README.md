@@ -47,8 +47,6 @@ van Vliet (2017), *Low Volatility Needs Little Trading*, reviews low-volatility 
 - The sample contains only one long historical path. Calendar anchoring (e.g., December vs June for annual rebalancing), market regimes, and volatility lookback sensitivity are worthwhile later robustness tests.
 - The adjusted-close execution convention is stylized; transaction costs and slippage are omitted intentionally.
 
-AI usage should be disclosed as required by the course. Students should review and understand the code and its limitations before submitting.
-
 
 ## Fixed-universe robustness checks
 The notebook runs the baseline first and reuses its cached adjusted closes for the lookback checks. The 252-, 504-, and 756-day lookbacks use the same candidate universe and trading dates. Each lookback exports `test_d_benchmark_comparison.csv` with both Sharpe estimates and both differences versus SPY. The pooled comparisons appear in `robustness_results/all_lookbacks_benchmark_comparison.csv` and the strategy summaries in `robustness_results/all_lookbacks_summary.csv`. To reproduce the checks from saved prices, use:
